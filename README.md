@@ -1,0 +1,2 @@
+# Klivio
+site-statique
