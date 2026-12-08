@@ -7,9 +7,9 @@
 
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="https://cloudflare.com" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cloudflare.com">
 
     <link rel="stylesheet" href="css/style.css">
 
@@ -17,23 +17,26 @@
 </head>
 <body>
     <header>
-        <img src="" alt="Logo du site">
+        <img src="img/logo.png" alt="Logo du site">
         <nav>
             <a href="#formations">Les formations</a>
-            <div class="searchBar">
-                <form>
-                    <input type="text" placeholder="Rechercher">
+                <form class="searchBar" role="search">
+                    <input type="search" placeholder="Rechercher" aria-label="Rechercher une formation">
+                    <button type="submit" aria-label="Lancer la recherche">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
                 </form>
-            </div>
     
             <div class="buttonsHeader">
-    
+                <a href="#" class="btn-outline">Connexion</a>
+                <a href="#" class="btn-primary">Inscription</a>
             </div>
         </nav>
     </header>
 
     <main>
         <section class="banner">
+            <img src="img/bg-header.png" alt="">
             <h1>Klivio, l’allié de votre progression</h1>
             <p>Les meilleures formations sur le développement personnel</p>
             <a href="#">En savoir plus</a>
@@ -46,14 +49,14 @@
                 <article class="card">
                     <!-- yaura 4 card -->
 
-                    <img src="" alt="photo de presentation de la formation">
+                    <img src="img/img-course.png" alt="photo de presentation de la formation">
                     <div class="price">
     
                     </div>
                     <h3>Parler en public</h3>
                     <p>Sonia Lefèvre | Coach prise de parole</p>
                     <div class="stars">
-    
+                        <i class="fa-solid fa-star"></i>
                     </div>
                     <p>Gagnez en aisance et captez votre auditoire</p>
                 </article>
@@ -68,14 +71,14 @@
             <div class="container">
                 <!-- yaura 4 card -->
                 <article class="card">
-                    <img src="" alt="photo de presentation de la formation">
+                    <img src="img/img-course.png" alt="photo de presentation de la formation">
                     <div class="price">
     
                     </div>
                     <h3>Mieux communiquer</h3>
                     <p>Julien Martel | Coach en comm.</p>
                     <div class="stars">
-    
+                        <i class="fa-solid fa-star"></i>
                     </div>
                     <p>Améliorez vos échanges et votre impact relationnel</p>
                 </article>
@@ -92,10 +95,10 @@
                 <!-- yaura 2 card -->
     
                 <article class="card">
-                    <img src="" alt="photo de profil du client">
+                    <img src="img/juliette.png" alt="photo de profil de Juliette">
                     <h3>Juliette</h3>
                     <div class="stars">
-    
+                        <i class="fa-solid fa-star"></i>
                     </div>
                     <p>J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante — parfait pour se former en autonomie.</p>
                 </article>
@@ -134,13 +137,13 @@
     
             </div>
 
-            <img src="" alt="femme heureuse des avantage klivio">
+            <img src="img/avantages.png" alt="femme heureuse des avantage klivio">
         </section>
         
         <section class="formationAdvantage">
             <h2>Les avantages Klivio</h2>
 
-            <img src="" alt="femme heureuse des avantage klivio">
+            <img src="img/become-author.png" alt="image de presentaion">
 
             <div class="formationAdvantageText">
                 <ul>
@@ -158,9 +161,9 @@
         <section class="regarding">
             <div class="regardingText">
                 <h2>À propos de Klivio</h2>
-                    <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.
-                    
-                    Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité  nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une  éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité</p>
+                    <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>
+
+                    <p>Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité  nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une  éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité</p>
             </div>
             <div class="logo">
 
