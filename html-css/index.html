@@ -371,55 +371,82 @@
         </section>
 
         <section class="contact">
-            <h2>Nous contacter</h2>
-
+            <h2>NOUS CONTACTER</h2>
             <form>
-                <div>
-                    <label for="name">Nom</label>
+                <div class="identity">
+                    <label class="sr-only" for="name">Nom</label>
                     <input type="text" name="name" id="name" placeholder="Nom">
 
-                    <label for="email">Email</label>
+                    <label class="sr-only" for="email">Email</label>
                     <input type="email" name="email" id="email" placeholder="Email">
                 </div>
-                <label for="message">Message</label>
+                <label class="sr-only" for="message">Message</label>
                 <textarea name="message" id="message" placeholder="Votre message"></textarea>
                 <button type="submit">Envoyer</button>
             </form>
         </section>
     </main>
 
+    <div class="decoration"></div>
     <footer>
 
-        <div class="legalMention">
-            <ul>
-                <li>CGU</li>
-                <li>CGV</li>
-                <li>FAQ</li>
-                <li>Contact</li>
-            </ul>
-        </div>
+        <div class="footerTop">
+            <img src="assets/images/logo.png" alt="Logo du site">
 
-        <div class="contactDetails">
-            <ul>
-                <li>1 place république, 75003 Paris</li>
-                <li>01.02.03.04.05</li>
-                <li>contact@klivio.fr</li>
-            </ul>
-        </div>
-
-
-        <div class="buttonsFooter">
-
-        </div>
-        <div class="bottom">
-            <p>© Klivio -  2025</p>
-            <div class="socialMedia">
-                <p>Suivez - nous</p>
-                <a href="#" aria-label="Suivez-nous sur Facebook"><i class="fa-brands fa-facebook"></i></a>
-                <a href="#" aria-label="Suivez-nous sur X"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="#" aria-label="Suivez-nous sur Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" aria-label="Suivez-nous sur LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <div class="footerText">
+                <div class="legalMention">
+                    <h4>Mentions légales</h4>
+                    <ul>
+                        <li>
+                            <p>CGU</p>
+                        </li>
+                        <li>
+                            <p>CGV</p>
+                        </li>
+                        <li>
+                            <p>FAQ</p>
+                        </li>
+                        <li>
+                            <p>Contact</p>
+                        </li>
+                    </ul>
+                </div>
+        
+                <div class="contactDetails">
+                    <h4>Coordonnées</h4>
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <p>1 place république,<br>75003 Paris</p>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <p>01.02.03.04.05</p>
+                        </li>
+                        <li>
+                            <i class="fa-regular fa-envelope"></i>
+                            <p>contact@klivio.fr</p>
+                        </li>
+                    </ul>
+                </div>
             </div>
+            <div class="buttonsFooter">
+                <a href="#" class="connexionBtn">Connexion</a>
+                <a href="#" class="inscriptionBtn">Inscription</a>
+            </div>
+        </div>
+
+        <div class="footerBottom">
+                <p>© Klivio -  2025</p>
+                <div class="socialMedia">
+                    <p>Suivez - nous</p>
+                    <div class="icons">
+                        <a href="#" aria-label="Suivez-nous sur Facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" aria-label="Suivez-nous sur X"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Suivez-nous sur Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Suivez-nous sur LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
         </div>
     </footer>
 </body>

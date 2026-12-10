@@ -12,6 +12,18 @@
     box-sizing: border-box;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 input {
   appearance: none;
   -webkit-appearance: none;
@@ -25,9 +37,10 @@ input {
   border-radius: 0;
 }
 
-input::placeholder {
+input::placeholder, textarea::placeholder{
   color: var(--white);
   opacity: 1;
+  font-family: 'Montserrat', sans-serif;
 }
 
 ul {
@@ -98,12 +111,16 @@ header img{
     height: 24px;   
 }
 
+.searchBar i{
+    font-size: 15px;
+}
+
 .buttonsHeader{
     display: flex;
     gap: 19px;
 }
 
-.buttonsHeader a, .primaryBtn{
+.buttonsHeader a,.buttonsFooter a, .primaryBtn{
     display: flex;
     align-items: center;
     justify-content: center;
@@ -331,7 +348,7 @@ header img{
 .review h3{
     font-weight: 700;
     font-size: 24px;
-    margin: 1 0 7 0;
+    margin: 1px 0 7px 0;
 }
 
 .review .card p{
@@ -392,6 +409,7 @@ header img{
 }
 
 .advantage i{
+    font-size: 30px;
     color: var(--green);
 }
 
@@ -414,6 +432,7 @@ header img{
 }
 
 .formationAdvantage i{
+    font-size: 30px;
     color: var(--white);
 }
 
@@ -459,4 +478,168 @@ header img{
 
 .regarding p{
     width: 686px;
+}
+
+
+/* FORM */
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 172px 77px 172px;
+    height: 663px;
+    width: 100%;
+    gap: 94px;
+}
+
+.contact h2{
+    font-weight: 900;
+    font-size: 40px;
+    color: var(--primary_color);
+    position: relative;
+    text-align: center;
+}
+
+.contact h2::after {
+  content: "";
+  display: block;
+  width: 350px;
+  height: 1px;
+  background-color: var(--green);
+  transform: translate(21px, 35px);
+
+}
+.contact form {
+    display: flex;
+    flex-direction: column;
+
+    height: 528px;
+    gap: 55px;
+}
+
+.contact input, .contact textarea{
+    background-color: var(--primary_color);
+    color: var(--white);
+}
+
+.identity input{
+    padding-left: 18px;
+    height: 45px;
+}
+#name{
+    width: 621px;
+}
+
+#email{
+    width: 598px;
+}
+
+.contact textarea{
+    height: 194px;
+    width: 100%;
+    padding: 15px;
+}
+
+.contact button{
+    width: 351px;
+    height: 45px;
+    background-color: var(--green);
+    color: var(--primary_color);
+    align-self: center;
+    border: none;
+    border-radius: 6px;
+}
+
+
+/* FOOTER */
+
+.decoration{
+    background: var(--primary_gradient);
+    width: 100%;
+    height: 18px;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--primary_color);
+    width: 100%;
+    height: 471px;
+    padding: 91px 100px 0 96px;
+    color: var(--white);
+}
+
+.footerTop{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding-bottom: 37px;
+    margin: 27px;
+}
+
+.footerText{
+    display: flex;
+    justify-content: space-between;
+    width: 430px;
+}
+
+footer img{
+    height: 87px;
+    width: 243px;
+}
+
+footer h4{
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.buttonsFooter{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footerTop::after{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: block;
+  width: 1482px;
+  height: 2px;
+  background-color: var(--green);
+}
+
+.footerBottom{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.socialMedia{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.socialMedia i{
+    font-size: 30px;
+}
+
+.contactDetails, .legalMention{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contactDetails ul, .legalMention ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contactDetails li{
+    display: flex;
+    gap: 19px;
 }
