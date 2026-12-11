@@ -17,9 +17,14 @@
 </head>
 <body>
     <header>
-        <img src="assets/images/logo.png" alt="Logo du site">
+        <div class="headerMobile">
+            <img src="assets/images/logo.png" alt="Logo du site">
+            <input type="checkbox" id="menu" class="menu">
+            <label for="menu" class="burger" aria-label="Menu"><i class="fa-solid fa-bars-staggered"></i></label>
+        </div>
         <nav>
-            <a href="#formations">Les formations</a>
+            
+            <a class="formationLink" href="#popularFormation">Les formations</a>
                 <form class="searchBar" role="search">
                     <input type="search" placeholder="Rechercher" aria-label="Rechercher une formation">
                     <button type="submit" aria-label="Lancer la recherche">
@@ -31,6 +36,7 @@
                 <a href="#" class="connexionBtn">Connexion</a>
                 <a href="#" class="inscriptionBtn">Inscription</a>
             </div>
+
         </nav>
     </header>
 
@@ -40,15 +46,14 @@
                 <h1>KLIVIO, L’ALLIÉ DE VOTRE PROGRESSION</h1>
                 <p>LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</p>
             </div>
-            <a href="#" class="primaryBtn">En savoir plus</a>
+            <a href="#regarding" class="primaryBtn">En savoir plus</a>
         </section>
 
-        <section class="popularFormation">
+        <section id="popularFormation" class="popularFormation">
             <h2>Les formations populaires</h2>
             
             <div class="container">
                 <article class="card">
-                    <!-- yaura 4 card -->
 
                     <img src="assets/images/img-course.png" alt="photo de presentation de la formation">
 
@@ -72,7 +77,6 @@
                 </article>
 
                 <article class="card">
-                    <!-- yaura 4 card -->
 
                     <img src="assets/images/img-course.png" alt="photo de presentation de la formation">
 
@@ -82,8 +86,8 @@
                             <span class="finalPrice">15,99 €</span> <span class="originPrice">60 €</span>
                         </div>
 
-                        <h3>Parler en public</h3>
-                        <p>Sonia Lefèvre | Coach prise de parole</p>
+                        <h3>Gérer le stress</h3>
+                        <p>Lucie Garnier | Formatrice</p>
                         <div class="stars">
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOn"></i>
@@ -91,12 +95,11 @@
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOff"></i>
                         </div>
-                        <p>Gagnez en aisance et captez votre auditoire</p>
+                        <p>Apprenez à rester serein face aux défis</p>
                     </div>
                 </article>
 
                 <article class="card">
-                    <!-- yaura 4 card -->
 
                     <img src="assets/images/img-course.png" alt="photo de presentation de la formation">
 
@@ -106,8 +109,8 @@
                             <span class="finalPrice">15,99 €</span> <span class="originPrice">60 €</span>
                         </div>
 
-                        <h3>Parler en public</h3>
-                        <p>Sonia Lefèvre | Coach prise de parole</p>
+                        <h3>Travailler en équipe</h3>
+                        <p>David Moreau | Expert</p>
                         <div class="stars">
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOn"></i>
@@ -115,12 +118,11 @@
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOn"></i>
                         </div>
-                        <p>Gagnez en aisance et captez votre auditoire</p>
+                        <p>Collaborez efficacement, même à distance</p>
                     </div>
                 </article>
 
                 <article class="card">
-                    <!-- yaura 4 card -->
 
                     <img src="assets/images/img-course.png" alt="photo de presentation de la formation">
 
@@ -130,8 +132,8 @@
                             <span class="finalPrice">15,99 €</span> <span class="originPrice">60 €</span>
                         </div>
 
-                        <h3>Parler en public</h3>
-                        <p>Sonia Lefèvre | Coach prise de parole</p>
+                        <h3>Gérer son temps</h3>
+                        <p>Claire Dumas | Coach organisation</p>
                         <div class="stars">
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOn"></i>
@@ -139,19 +141,19 @@
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOff"></i>
                         </div>
-                        <p>Gagnez en aisance et captez votre auditoire</p>
+                        <p>Optimisez vos journées et gagnez en efficacité</p>
                     </div>
                 </article>
 
                
             </div>
             
-            <a href="#">Voir plus de formations</a>
+            <a href="#recentFormation">Voir plus de formations</a>
         </section>
 
 
 
-        <section class="recentFormation">
+        <section id="recentFormation" class="recentFormation">
             <h2>Les formations récentes</h2>
 
             <div class="container">
@@ -187,8 +189,8 @@
                             <span class="finalPrice">15,99 €</span> <span class="originPrice">60 €</span>
                         </div>
                         
-                        <h3>Mieux communiquer</h3>
-                        <p>Julien Martel | Coach en comm.</p>
+                        <h3>Maîtriser ses émotions</h3>
+                        <p>Amel Benali | Psy. du travail</p>
                         <div class="stars">
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOn"></i>
@@ -196,7 +198,7 @@
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOn"></i>
                         </div>
-                        <p>Améliorez vos échanges et votre impact relationnel</p>
+                        <p>Développez calme et intelligence émotionnelle</p>
                     </div>
                 </article>
 
@@ -209,8 +211,8 @@
                             <span class="finalPrice">15,99 €</span> <span class="originPrice">60 €</span>
                         </div>
                         
-                        <h3>Mieux communiquer</h3>
-                        <p>Julien Martel | Coach en comm.</p>
+                        <h3>Résoudre les problèmes</h3>
+                        <p>Thomas Rivière | Expert</p>
                         <div class="stars">
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOn"></i>
@@ -218,7 +220,7 @@
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOff"></i>
                         </div>
-                        <p>Améliorez vos échanges et votre impact relationnel</p>
+                        <p>Analysez, décidez et trouvez des solutions durables</p>
                     </div>
                 </article>
 
@@ -231,8 +233,8 @@
                             <span class="finalPrice">15,99 €</span> <span class="originPrice">60 €</span>
                         </div>
                         
-                        <h3>Mieux communiquer</h3>
-                        <p>Julien Martel | Coach en comm.</p>
+                        <h3>Leadership positif</h3>
+                        <p>Marc Nguyen | Consultant</p>
                         <div class="stars">
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOn"></i>
@@ -240,12 +242,12 @@
                             <i class="fa-solid fa-star starOn"></i>
                             <i class="fa-solid fa-star starOff"></i>
                         </div>
-                        <p>Améliorez vos échanges et votre impact relationnel</p>
+                        <p>Inspirez, motivez et fédérez votre équipe</p>
                     </div>
                 </article>
             </div>
 
-            <a href="#">Voir plus de formations</a>
+            <a href="#popularFormation">Voir plus de formations</a>
 
         </section>
 
@@ -358,7 +360,7 @@
 
         </section>
 
-        <section class="regarding">
+        <section id="regarding" class="regarding">
             <div class="regardingText">
                 <h2>À PROPOS DE KLIVIO</h2>
                     <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>

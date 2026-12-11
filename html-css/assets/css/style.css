@@ -24,6 +24,11 @@
   border: 0;
 }
 
+.searchBar input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
 input {
   appearance: none;
   -webkit-appearance: none;
@@ -61,7 +66,13 @@ header{
     align-items: center;
     flex-direction: row;
     height: 80px;
+    width: 100%;
     background-color: var(--primary_color);
+}
+
+.headerMobile{
+    display: flex;
+    align-items: center;
 }
 
 header nav{
@@ -101,6 +112,7 @@ header img{
     color: var(--white);
     width: 80%;
     height: 90%;
+    outline: none;
 }
 
 .searchBar button{
@@ -139,11 +151,24 @@ header img{
 }
 
 
+.menu-toggle {
+  display: none;
+}
+
+/* Bouton burger caché sur grand écran */
+.burger {
+  display: none;
+  cursor: pointer;
+  user-select: none;
+  color: var(--white);
+}
+
+
 /* BANNER */
 
 .banner{
     width: 100%;
-    height: 451px;
+    height: 450px;
     background-image:
     var(--transparent_gradient),
     url("../images/bg-header.png");
@@ -409,7 +434,6 @@ header img{
 }
 
 .advantage i{
-    font-size: 30px;
     color: var(--green);
 }
 
@@ -432,7 +456,6 @@ header img{
 }
 
 .formationAdvantage i{
-    font-size: 30px;
     color: var(--white);
 }
 
@@ -523,12 +546,17 @@ header img{
     color: var(--white);
 }
 
+.identity{
+    display: flex;
+    gap: 138px;
+}
+
 .identity input{
     padding-left: 18px;
     height: 45px;
 }
 #name{
-    width: 621px;
+    width: 599px;
 }
 
 #email{
@@ -575,7 +603,7 @@ footer{
     justify-content: space-between;
     position: relative;
     padding-bottom: 37px;
-    margin: 27px;
+    margin-bottom: 27px;
 }
 
 .footerText{
@@ -607,7 +635,7 @@ footer h4{
   left: 50%;
   transform: translateX(-50%);
   display: block;
-  width: 1482px;
+  width: 100%;
   height: 2px;
   background-color: var(--green);
 }
@@ -643,3 +671,340 @@ footer h4{
     display: flex;
     gap: 19px;
 }
+
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        min-height: 80px;
+        padding: 20px;
+    }
+
+    .headerMobile {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    header img {
+        margin-left: 0;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    /* On cache uniquement le <nav> entier par défaut */
+    header nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+        margin-top: 25px;
+    }
+
+    /* C'EST CETTE LIGNE QUI OUVRE LE MENU : elle détecte le clic dans .headerMobile et ouvre le <nav> juste après (+) */
+    .headerMobile:has(.menu:checked) + nav {
+        display: flex;
+    }
+
+    /* On adapte la largeur de la recherche et des boutons quand le menu est ouvert */
+    .searchBar {
+        width: 100%;
+    }
+
+    .buttonsHeader {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    /* --- GARDEZ TOUT LE RESTE DE VOTRE CODE (.popularFormation, .banner, etc.) EN DESSOUS --- */
+
+
+    h2{
+        text-align: center;
+    }
+
+        /* --- BANNER --- */
+    .banner {
+        height: auto;
+        padding: 45px 17px;
+        text-align: center;
+        justify-content: space-between;
+        gap: 27px;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+        font-weight: 800;
+    }
+
+    .banner p {
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .bannerText{
+        gap: 27px;
+    }
+
+   /* Formation (Passage en 1 colonne) */
+    .popularFormation,
+    .recentFormation {
+        height: auto;
+        padding: 20px 40px 40px 40px;
+        gap: 36px;
+    }
+
+    .popularFormation .container,
+    .recentFormation .container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .popularFormation .card,
+    .recentFormation .card {
+        width: 100%;
+        height: auto;
+    }
+    /* --- REVIEW (Avis en 1 colonne) --- */
+    .review {
+        padding: 40px 20px 40px 30px;
+    }
+
+    .review h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .review .container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .review p{
+        line-height: 30px;
+    }
+
+    .review .card {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        align-items: center;
+    }
+
+    /* --- ADVANTAGE & FORMATION ADVANTAGE (1 colonne) --- */
+    .advantage,
+    .formationAdvantage {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 30px 40px 30px;
+        gap: 30px;
+    }
+
+    .advantage img,
+    .formationAdvantage img {
+        width: 100%;
+        height: auto;
+    }
+
+    .advantage h2,
+    .formationAdvantage h2 {
+        font-size: 30px;
+        font-weight: 900;
+        line-height: 36px;
+    }
+
+    .advantageText,
+    .formationAdvantageText {
+        font-size: 20px;
+        gap: 20px;
+        line-height: 28px;
+    }
+
+    .advantage li,
+    .formationAdvantage li {
+        gap: 40px;
+        justify-content: flex-start;
+    }
+
+    .advantage i,
+    .formationAdvantage i{
+        font-size: 25px;
+        width: 30px;
+        flex-shrink: 0;
+    }
+
+    .formationAdvantage p {
+        width: 100%;
+        line-height: 28px;
+    }
+
+    /* Libère le h2 et la liste pour pouvoir intercaler l'image entre eux */
+    .formationAdvantageText {
+        display: contents;
+    }
+
+    /* 1. Le titre en premier */
+    .formationAdvantage h2 {
+        order: 1;
+    }
+
+    /* 2. L'image juste en dessous du titre */
+    .formationAdvantage img {
+        order: 2;
+        width: 100%;
+        height: auto;
+    }
+
+    /* 3. La liste de texte en dernier */
+    .formationAdvantage ul {
+        order: 3;
+    }
+
+    /* --- REGARDING (À propos en 1 colonne) --- */
+    .regarding {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .regarding .logo {
+        width: 100%;
+        height: 370px;
+        padding: 50px 20px;
+    }
+
+    .regarding img {
+        width: 214px;
+        height: 77px;
+    }
+
+    .regardingText {
+        width: 100%;
+        height: auto;
+        padding: 40px 20px;
+        gap: 20px;
+        line-height: 28px;
+    }
+
+    .regarding h2 {
+        font-size: 30px;
+        font-weight: 900;
+    }
+
+    .regarding p {
+        width: 100%;
+    }
+
+        /* --- CONTACT (Formulaire en 1 colonne) --- */
+    .contact {
+        height: auto;
+        padding: 40px 20px;
+        gap: 50px;
+    }
+
+    .contact h2 {
+        font-size: 30px;
+        font-weight: 900;
+    }
+
+    /* Adapte le trait vert sous le titre pour éviter qu'il ne dépasse */
+    .contact h2::after {
+        display: none;
+    }
+
+    .contact form {
+        width: 100%;
+        height: auto;
+        gap: 25px;
+    }
+
+    .contact textarea::placeholder,
+    .contact input::placeholder{
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    .contact button{
+        font-weight: 500;
+        font-size: 15px;
+    }
+
+    /* Empile les champs Nom et Email l'un sous l'autre */
+    .identity {
+        flex-direction: column;
+        gap: 25px;
+        width: 100%;
+    }
+
+    #name, #email {
+        width: 100%;
+    }
+
+    .contact button {
+        width: 100%;
+    }
+
+    /* --- FOOTER (En 1 colonne) --- */
+    footer {
+        height: auto;
+        padding: 50px 20px;
+    }
+
+    .footerTop {
+        flex-direction: column;
+        align-items: center;
+        gap: 45px;
+        text-align: center;
+    }
+
+    footer img {
+        width: 243px;
+        height: 87px;
+        height: auto;
+    }
+
+    .footerText {
+        flex-direction: column;
+        width: 100%;
+        gap: 30px;
+    }
+
+    .contactDetails p{
+        width: 50%;
+    }
+    .contactDetails p,
+    .legalMention p{
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    .legalMention,
+    .contactDetails{
+        gap: 20px;
+    }
+
+    .contactDetails li {
+        justify-content: center;
+        text-align: start;
+    }
+
+    .buttonsFooter {
+        display: none;
+    }
+
+    .footerBottom {
+        display: none;
+    }
+
+    .footerTop::after{
+        display: none;
+    }
+
+
+} 
