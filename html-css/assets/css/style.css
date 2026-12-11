@@ -56,6 +56,10 @@ body {
     font-family: 'Montserrat', sans-serif;
 }
 
+textarea {
+  resize: none;
+}
+
 
 /* HEADER */
 
@@ -770,6 +774,10 @@ footer h4{
         width: 100%;
         height: auto;
     }
+
+    .popularFormation h2, .recentFormation h2{
+        height: auto;
+    }
     /* --- REVIEW (Avis en 1 colonne) --- */
     .review {
         padding: 40px 20px 40px 30px;
@@ -1005,6 +1013,5 @@ footer h4{
     .footerTop::after{
         display: none;
     }
-
 
 } 

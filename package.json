@@ -1,0 +1,24 @@
+{
+  "name": "klivio",
+  "version": "1.0.0",
+  "description": "site-statique",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThomasDelporte-web/Klivio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ThomasDelporte-web/Klivio/issues"
+  },
+  "homepage": "https://github.com/ThomasDelporte-web/Klivio#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
