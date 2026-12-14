@@ -16,37 +16,78 @@
     <title>Klivio - Formations en ligne sur le développement personnel</title>
 </head>
 <body>
-    <header>
-        <div>
-            <img src="assets/images/logo.png" alt="Logo du site">
-            <input type="checkbox" id="menu">
-            <label for="menu" aria-label="Menu"><i class="fa-solid fa-bars-staggered"></i></label>
+    <!-- <header class="flex justify-between w-full h-28 items-center px-10 py-6 bg-klivio-bleu text-klivio-white gap-16">
+        <div class="flex items-center h-full">
+            <img class="h-full" src="assets/images/logo.png" alt="Logo du site">
+            <input class="hidden" type="checkbox" id="menu">
+            <label class="hidden" for="menu" aria-label="Menu"><i class="fa-solid fa-bars-staggered"></i></label>
         </div>
-        <nav>
-            
+
+        <nav class="flex justify-between items-center w-full">
             <a href="#popularFormation">Les formations</a>
-                <form role="search">
-                    <input type="search" placeholder="Rechercher" aria-label="Rechercher une formation">
+                <form class="border rounded-md border-slate-500 w-100 flex justify-between p-2.5 focus-within:outline-2" role="search">
+                    <input class="w-full focus:outline-none" type="text" placeholder="Rechercher" aria-label="Rechercher une formation">
                     <button type="submit" aria-label="Lancer la recherche">
                         <i class="fa-solid fa-magnifying-glass"></i>
                     </button>
                 </form>
     
-            <div class="buttonsHeader">
-                <a href="#">Connexion</a>
-                <a href="#">Inscription</a>
+            <div>
+                <a class="px-4 py-2 text-sm font-medium text-slate-300 border border-slate-700 rounded-lg hover:text-white hover:border-[#1CC5DC] transition-colors" href="#">Connexion</a>
+                <a class="px-5 py-2 text-sm font-bold text-slate-900 bg-linear-to-r from-klivio-vert to-klivio-cyan rounded-lg hover:opacity-90 hover:shadow-[0_0_15px_rgba(46,229,157,0.4)] transition-all" href="#">Inscription</a>
             </div>
 
         </nav>
-    </header>
+    </header> -->
+    <header class="flex justify-between items-center w-full h-24 px-10 bg-klivio-bleu text-klivio-white gap-12">
+    <!-- Logo & Menu Burger -->
+    <div class="flex items-center h-12 shrink-0">
+        <a href="#" class="h-full">
+            <img class="h-full object-contain" src="assets/images/logo.png" alt="Logo Klivio">
+        </a>
+        <input class="hidden" type="checkbox" id="menu">
+        <label class="hidden" for="menu" aria-label="Menu">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </label>
+    </div>
+
+    <!-- Navigation principale -->
+    <nav class="flex justify-between items-center w-full gap-6">
+        <a href="#popularFormation" class="hover:text-klivio-cyan transition-colors shrink-0">
+            Les formations
+        </a>
+
+        <form class="border rounded-md border-slate-600 bg-klivio-card w-full max-w-md flex items-center justify-between gap-2 px-3 py-2 focus-within:outline-2 focus-within:outline-klivio-cyan" role="search">
+            <input 
+                class="w-full bg-transparent text-sm focus:outline-none" 
+                type="text" 
+                placeholder="Rechercher" 
+                aria-label="Rechercher une formation"
+            >
+            <button type="submit" aria-label="Lancer la recherche" class="text-slate-400 hover:text-klivio-cyan transition-colors cursor-pointer">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </form>
+
+        <div class="flex items-center gap-3 shrink-0">
+            <a class="px-4 py-2 text-sm font-medium text-slate-300 border border-slate-700 rounded-lg hover:text-klivio-white hover:border-klivio-cyan transition-colors" href="#">
+                Connexion
+            </a>
+            <a class="px-5 py-2 text-sm font-bold text-klivio-bleu bg-linear-to-r from-klivio-vert to-klivio-cyan rounded-lg hover:opacity-90 hover:shadow-[0_0_15px_rgba(68,221,138,0.4)] transition-all" href="#">
+                Inscription
+            </a>
+        </div>
+    </nav>
+</header>
+
 
     <main>
-        <section>
-            <div>
-                <h1 class="">KLIVIO, L’ALLIÉ DE VOTRE PROGRESSION</h1>
-                <p>LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</p>
+        <section class="banniere-klivio relative w-full py-28 px-6 flex flex-col items-center justify-center text-center gap-6">
+            <div class="max-w-3xl space-y-3">
+                <h1 class="text-3xl md:text-5xl font-extrabold text-klivio-bleu tracking-tight">KLIVIO, L’ALLIÉ DE VOTRE PROGRESSION</h1>
+                <p class="text-base md:text-lg font-semibold text-klivio-bleu">LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</p>
             </div>
-            <a href="#regarding">En savoir plus</a>
+            <a href="#regarding" class="px-8 py-3.5 bg-klivio-bleu text-klivio-white font-bold rounded-lg hover:scale-105 transition-transform shadow-lg">En savoir plus</a>
         </section>
 
         <section id="popularFormation">

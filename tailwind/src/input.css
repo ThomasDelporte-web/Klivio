@@ -2,4 +2,20 @@
 
 @theme {
   --font-sans: "Montserrat", sans-serif;
+
+  --color-klivio-vert: #44DD8A;
+  --color-klivio-cyan: #15B7E2;
+  --color-klivio-bleu: #0F172A;
+  --color-klivio-white: #F8FAFC;
+  --color-klivio-card: #1E293B;
+}
+
+@layer components {
+  .banniere-klivio {
+    background-image: 
+      linear-gradient(to right, rgba(68, 221, 138, 0.85), rgba(21, 183, 226, 0.85)),
+      url("../assets/images/bg-header.png");
+    background-size: cover;
+    background-position: center;
+  }
 }
