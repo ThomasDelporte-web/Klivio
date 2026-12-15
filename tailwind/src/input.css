@@ -20,6 +20,10 @@
   }
   .klivio-card {
     @apply rounded-xl bg-klivio-card shadow-sm text-klivio-white flex flex-col gap-2 w-100 hover:scale-110 transition;
+
+    & .klivio-text{
+      @apply flex flex-col gap-3 px-4 py-2;
+    }
   }
 
   .klivio-container{
