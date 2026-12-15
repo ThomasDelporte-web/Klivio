@@ -18,4 +18,15 @@
     background-size: cover;
     background-position: center;
   }
+  .klivio-card {
+    @apply rounded-xl bg-klivio-card shadow-sm text-klivio-white flex flex-col gap-2 w-100 hover:scale-110 transition;
+  }
+
+  .klivio-container{
+    @apply w-full flex justify-center gap-20;
+  }
+
+  .klivio-title{
+    @apply font-bold text-klivio-bleu text-5xl;
+  }
 }
