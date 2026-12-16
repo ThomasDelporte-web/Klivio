@@ -33,4 +33,193 @@
   .klivio-title{
     @apply font-bold text-klivio-bleu text-5xl;
   }
+
+  .klivio-review {
+    @apply flex flex-col w-full px-6 md:px-16 py-24 bg-slate-100;
+
+    & h2 {
+      @apply font-bold text-klivio-bleu text-4xl md:text-5xl text-center mb-16;
+    }
+
+    & .review-container {
+      @apply w-full max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-stretch;
+    }
+
+    & .review-card {
+      @apply flex flex-col items-center text-center rounded-2xl bg-klivio-card text-klivio-white p-8 shadow-lg border-t-4 border-klivio-vert transition duration-300 hover:-translate-y-1;
+
+      & img {
+        @apply w-20 h-20 rounded-full object-cover border-2 border-klivio-cyan mb-4 shadow-md;
+      }
+
+      & h3 {
+        @apply text-xl font-bold tracking-wide;
+      }
+
+      & div:has(.fa-star) {
+        @apply flex gap-1 text-amber-300 text-sm my-3;
+      }
+
+      & p {
+        @apply text-slate-300 text-sm leading-relaxed italic mt-2;
+      }
+    }
+  }
+
+  .klivio-feature {
+    @apply w-full max-w-7xl mx-auto px-6 md:px-16 py-24 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center;
+
+    & > div {
+      @apply flex flex-col;
+    }
+
+    & h2 {
+      @apply font-bold w-full text-klivio-bleu text-3xl md:text-5xl mb-10 text-center lg:text-left;
+    }
+
+    & ul {
+      @apply flex flex-col gap-5;
+    }
+
+    & li {
+      @apply flex items-start gap-4 p-3 rounded-xl transition hover:bg-slate-100;
+
+      & i {
+        @apply flex! items-center justify-center w-10! h-10 shrink-0 rounded-xl bg-klivio-bleu text-klivio-vert text-lg shadow-sm;
+      }
+
+      & p {
+        @apply mt-0.5 text-klivio-bleu font-medium text-base md:text-lg leading-snug;
+      }
+    }
+
+    & img {
+      @apply w-full max-w-md lg:max-w-full mx-auto rounded-2xl object-cover shadow-xl border-b-4 border-r-4 border-klivio-cyan;
+    }
+  }
+
+      .klivio-about {
+    @apply w-full bg-klivio-bleu text-klivio-white py-20 px-6 md:px-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center;
+
+    & > div:first-child {
+      @apply flex flex-col gap-6 max-w-2xl mx-auto;
+
+      & h2 {
+        @apply font-bold text-3xl md:text-5xl text-klivio-vert;
+      }
+
+      & p {
+        @apply text-slate-300 text-base md:text-lg leading-relaxed;
+      }
+    }
+
+    & > div:last-child {
+      @apply flex justify-center items-center;
+
+      & img {
+        @apply w-56 md:w-72 h-auto;
+      }
+    }
+  }
+
+      .klivio-contact {
+    @apply w-full max-w-3xl mx-auto px-6 md:px-16 py-24 flex flex-col;
+
+    & h2 {
+      @apply font-bold text-klivio-bleu text-3xl md:text-5xl text-center mb-12;
+    }
+
+    & form {
+      @apply flex flex-col gap-6;
+
+      /* Ta div unique : place les 2 inputs côte à côte sur ordinateur */
+      & > div {
+        @apply grid grid-cols-1 md:grid-cols-2 gap-6;
+      }
+
+      /* Masque visuellement les labels tout en gardant l'accessibilité */
+      & label {
+        @apply sr-only;
+      }
+
+      /* Style commun des champs Nom, Email et Message */
+      & input,
+      & textarea {
+        @apply w-full rounded-xl border border-slate-400 bg-white px-4 py-3 text-klivio-bleu placeholder:text-slate-500 focus:border-klivio-cyan focus:outline-none focus:ring-2 focus:ring-klivio-cyan/30 transition;
+      }
+
+      & textarea {
+        @apply min-h-36 resize-y;
+      }
+
+      & button {
+        @apply self-center mt-2 px-10 py-4 rounded-xl font-bold text-klivio-bleu bg-linear-to-r from-klivio-vert to-klivio-cyan hover:opacity-90 transition shadow-md cursor-pointer;
+      }
+    }
+  }
+  .klivio-divider {
+    @apply w-full h-4 bg-linear-to-r from-klivio-vert to-klivio-cyan;
+  }
+
+  .klivio-footer {
+    @apply w-full bg-klivio-bleu text-klivio-white pt-16 pb-8 px-6 md:px-16;
+
+    & > div:first-child {
+      @apply max-w-7xl mx-auto pb-12 border-b border-slate-700/80 flex flex-col lg:flex-row justify-between items-start gap-12;
+
+      & > img {
+        @apply w-36 h-auto shrink-0;
+      }
+
+      & > div:nth-of-type(1) {
+        @apply flex flex-col sm:flex-row gap-12 md:gap-20;
+
+        & h4 {
+          @apply font-bold text-lg text-klivio-vert mb-4;
+        }
+
+        & ul {
+          @apply flex flex-col gap-3 text-sm text-slate-300;
+        }
+
+        & li {
+          @apply flex items-start gap-3;
+
+          & i {
+            @apply text-klivio-cyan mt-1 shrink-0;
+          }
+        }
+      }
+
+      & > div:nth-of-type(2) {
+        @apply flex flex-col gap-3 w-full sm:w-44;
+
+        & a:first-child {
+          @apply text-center py-2.5 px-6 rounded-lg font-semibold bg-white text-klivio-bleu hover:bg-slate-200 transition;
+        }
+
+        & a:last-child {
+          @apply text-center py-2.5 px-6 rounded-lg font-semibold text-klivio-bleu bg-linear-to-r from-klivio-vert to-klivio-cyan hover:opacity-90 transition;
+        }
+      }
+    }
+
+    & > div:last-child {
+      @apply max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-slate-400;
+
+      & > div {
+        @apply flex items-center gap-4;
+
+        & > div {
+          @apply flex items-center gap-4 text-xl text-klivio-white;
+
+          & a {
+            @apply hover:text-klivio-vert transition;
+          }
+        }
+      }
+    }
+  }
+
+
 }
