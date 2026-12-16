@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Montserrat", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
 
   --color-klivio-vert: #44DD8A;
   --color-klivio-cyan: #15B7E2;
@@ -11,29 +11,124 @@
 }
 
 @layer components {
-  .banniere-klivio {
+
+  /*  HEADER   */
+  .klivio-header {
+    @apply sticky top-0 z-50 flex flex-wrap lg:flex-nowrap justify-between items-center w-full min-h-20 lg:h-24 px-6 lg:px-12 py-4 lg:py-0 bg-klivio-bleu/90 backdrop-blur-md border-b border-klivio-cyan/25 text-klivio-white lg:gap-12 shadow-lg;
+
+    & > div:first-child {
+      @apply flex items-center justify-between w-full lg:w-auto h-11 shrink-0;
+
+      & a {
+        @apply h-full transition-transform duration-300 hover:scale-105;
+
+        & img {
+          @apply h-full object-contain;
+        }
+      }
+
+      & label {
+        @apply lg:hidden text-2xl cursor-pointer text-klivio-vert hover:text-klivio-cyan transition-colors;
+      }
+    }
+
+    
+    & nav {
+      @apply hidden peer-checked:flex flex-col lg:flex lg:flex-row justify-between items-stretch lg:items-center w-full gap-6 pt-6 pb-4 lg:py-0 border-t border-slate-700/60 lg:border-none mt-4 lg:mt-0;
+
+      & > a {
+        @apply font-semibold text-sm uppercase tracking-wider text-slate-200 hover:text-klivio-vert transition-colors shrink-0 text-center lg:text-left;
+      }
+
+      & form {
+        @apply rounded-full border border-slate-600/80 bg-klivio-card/80 w-full lg:max-w-md flex items-center justify-between gap-2 px-5 py-2.5 focus-within:border-klivio-vert focus-within:ring-2 focus-within:ring-klivio-vert/25 transition-all;
+
+        & input {
+          @apply w-full bg-transparent text-sm text-klivio-white placeholder:text-slate-400 focus:outline-none;
+        }
+
+        & button {
+          @apply text-klivio-cyan hover:text-klivio-vert transition-colors cursor-pointer;
+        }
+      }
+
+      & > div {
+        @apply flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 shrink-0;
+
+        & a:first-child {
+          @apply px-5 py-2.5 lg:py-2 text-sm font-semibold text-center text-klivio-vert border border-klivio-vert/50 rounded-full hover:bg-klivio-vert/10 transition-all;
+        }
+
+        & a:last-child {
+          @apply px-6 py-2.5 lg:py-2 text-sm font-bold text-center text-klivio-bleu bg-linear-to-r from-klivio-vert to-klivio-cyan rounded-full hover:scale-105 hover:shadow-[0_0_20px_rgba(68,221,138,0.45)] transition-all;
+        }
+      }
+    }
+  }
+
+    /*  BANNER  */
+
+    .banniere-klivio {
     background-image: 
-      linear-gradient(to right, rgba(68, 221, 138, 0.85), rgba(21, 183, 226, 0.85)),
+      radial-gradient(circle at top right, rgba(21, 183, 226, 0.28), transparent 55%),
+      linear-gradient(to right, rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.78)),
       url("../assets/images/bg-header.png");
     background-size: cover;
     background-position: center;
   }
-    .klivio-card {
-    @apply rounded-xl bg-klivio-card shadow-sm text-klivio-white flex flex-col gap-2 w-full max-w-sm mx-auto lg:max-w-none hover:scale-105 lg:hover:scale-110 transition;
+
+  /*  FORMATIONS  */
+
+      .klivio-card {
+    @apply relative rounded-2xl bg-klivio-card shadow-lg text-klivio-white flex flex-col w-full max-w-sm mx-auto lg:max-w-none overflow-hidden border border-slate-700/70 hover:border-klivio-vert hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(68,221,138,0.2)] transition-all duration-300;
+
+    /* Image avec léger zoom fluide au survol de la carte */
+    & img {
+      @apply w-full h-48 object-cover transition-transform duration-500;
+    }
 
     & .klivio-text {
-      @apply flex flex-col gap-3 px-4 py-4;
+      @apply relative flex flex-col gap-3 p-6 flex-1;
+
+            /* Badge de prix sombre très lisible par-dessus l'image verte */
+      & > div:first-child {
+        @apply -mt-11 mb-1 self-end px-4 py-1.5 rounded-full font-bold text-sm bg-klivio-bleu text-klivio-white border-2 border-klivio-white shadow-lg w-auto;
+
+        & span:first-child {
+          @apply text-klivio-vert;
+        }
+
+        & span:last-child {
+          @apply text-xs text-slate-400 line-through ml-1;
+        }
+      }
+
+
+      & h3 {
+        @apply font-bold text-xl lg:text-2xl leading-snug;
+      }
+
+      & h3 + p {
+        @apply text-xs uppercase tracking-wider font-semibold text-klivio-cyan;
+      }
+
+      & p:last-child {
+        @apply text-sm opacity-85 mt-auto pt-2 leading-relaxed;
+      }
     }
   }
 
   .klivio-container {
-    @apply w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 lg:gap-12 items-stretch;
+    @apply w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 items-stretch;
   }
 
-  .klivio-title {
-    @apply font-bold text-klivio-bleu text-3xl sm:text-4xl lg:text-5xl;
+    .klivio-title {
+    @apply font-extrabold text-klivio-bleu text-3xl sm:text-4xl lg:text-5xl text-center after:content-[''] after:block after:w-24 after:h-1.5 after:mx-auto after:mt-4 after:rounded-full after:bg-linear-to-r after:from-klivio-vert after:to-klivio-cyan;
   }
 
+
+
+  /*  REVIEWS  */
 
   .klivio-review {
     @apply flex flex-col w-full px-6 md:px-16 py-24 bg-slate-100;
@@ -66,7 +161,7 @@
       }
     }
   }
-
+  /*  ADVANTAGES  */
   .klivio-feature {
     @apply w-full max-w-7xl mx-auto px-6 md:px-16 py-24 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center;
 
@@ -123,6 +218,8 @@
     }
   }
 
+  /*  CONTACT */
+
       .klivio-contact {
     @apply w-full max-w-3xl mx-auto px-6 md:px-16 py-24 flex flex-col;
 
@@ -156,6 +253,7 @@
     }
   }
 
+  /*  FOOTER  */
 
   .klivio-divider {
     @apply w-full h-4 bg-linear-to-r from-klivio-vert to-klivio-cyan;
@@ -175,7 +273,7 @@
       & > div:nth-of-type(1) {
         @apply flex flex-col sm:flex-row gap-12 md:gap-20;
 
-        & h4 {
+        & h3 {
           @apply font-bold text-lg text-klivio-vert mb-4;
         }
 

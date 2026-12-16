@@ -4,8 +4,10 @@ Intégration de la page d'accueil de **Klivio**, une plateforme de formations en
 
 ## Liens en ligne
 
-* **Version HTML / CSS :** [https://thomasdelporte-web.github.io/Klivio/html-css/](https://github.io)
-* **Version Tailwind CSS :** [https://thomasdelporte-web.github.io/Klivio/tailwind/](https://github.io)
+* **Version HTML / CSS :** [GitHub Pages html-css](https://thomasdelporte-web.github.io/Klivio/html-css/)
+* **Version Tailwind CSS :** [GitHub Pages tailwind](https://thomasdelporte-web.github.io/Klivio/tailwind/)
+
+* **Maquette originale Figma :** [Figma maquette](https://www.figma.com/design/CCawn0KFbI6CXSFL2CVmSx/Maquette-Klivio---EPITECH?node-id=0-1&p=f)
 
 ## Structure du projet
 
@@ -21,7 +23,7 @@ Intégration de la page d'accueil de **Klivio**, une plateforme de formations en
 * **Typographie & Icônes :** Google Fonts (`Montserrat`), Font Awesome
 * **Qualité & Accessibilité :** Validation W3C, vérification des contrastes et de l'accessibilité (WAVE), responsive desktop et mobile
 
-##  Auteur
+## Auteur
 
-* **[Thomas DELPORTE]** — [Mon profil GitHub](https://github.com)
+* **Thomas Delporte** — [Mon profil GitHub](https://github.com/thomasdelporte-web)
 
