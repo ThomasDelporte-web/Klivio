@@ -16,48 +16,27 @@
     <title>Klivio - Formations en ligne sur le développement personnel</title>
 </head>
 <body>
-    <!-- <header class="flex justify-between w-full h-28 items-center px-10 py-6 bg-klivio-bleu text-klivio-white gap-16">
-        <div class="flex items-center h-full">
-            <img class="h-full" src="assets/images/logo.png" alt="Logo du site">
-            <input class="hidden" type="checkbox" id="menu">
-            <label class="hidden" for="menu" aria-label="Menu"><i class="fa-solid fa-bars-staggered"></i></label>
-        </div>
-
-        <nav class="flex justify-between items-center w-full">
-            <a href="#popularFormation">Les formations</a>
-                <form class="border rounded-md border-slate-500 w-100 flex justify-between p-2.5 focus-within:outline-2" role="search">
-                    <input class="w-full focus:outline-none" type="text" placeholder="Rechercher" aria-label="Rechercher une formation">
-                    <button type="submit" aria-label="Lancer la recherche">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </button>
-                </form>
-    
-            <div>
-                <a class="px-4 py-2 text-sm font-medium text-slate-300 border border-slate-700 rounded-lg hover:text-white hover:border-[#1CC5DC] transition-colors" href="#">Connexion</a>
-                <a class="px-5 py-2 text-sm font-bold text-slate-900 bg-linear-to-r from-klivio-vert to-klivio-cyan rounded-lg hover:opacity-90 hover:shadow-[0_0_15px_rgba(46,229,157,0.4)] transition-all" href="#">Inscription</a>
-            </div>
-
-        </nav>
-    </header> -->
-    <header class="flex justify-between items-center w-full h-24 px-10 bg-klivio-bleu text-klivio-white gap-12">
+    <header class="relative flex flex-wrap lg:flex-nowrap justify-between items-center w-full min-h-20 lg:h-24 px-6 lg:px-10 py-4 lg:py-0 bg-klivio-bleu text-klivio-white lg:gap-12">
     <!-- Logo & Menu Burger -->
-    <div class="flex items-center h-12 shrink-0">
+    <div class="flex items-center justify-between w-full lg:w-auto h-12 shrink-0">
         <a href="#" class="h-full">
             <img class="h-full object-contain" src="assets/images/logo.png" alt="Logo Klivio">
         </a>
-        <input class="hidden" type="checkbox" id="menu">
-        <label class="hidden" for="menu" aria-label="Menu">
+        
+        <!-- Checkbox cachée + Icône Burger visible uniquement sous lg (1024px) -->
+        <label class="lg:hidden text-2xl cursor-pointer text-klivio-white hover:text-klivio-cyan transition-colors" for="menu" aria-label="Menu">
             <i class="fa-solid fa-bars-staggered"></i>
         </label>
     </div>
-
-    <!-- Navigation principale -->
-    <nav class="flex justify-between items-center w-full gap-6">
-        <a href="#popularFormation" class="hover:text-klivio-cyan transition-colors shrink-0">
+    
+    <input class="peer hidden" type="checkbox" id="menu">
+    <!-- Navigation principale : cachée sur mobile par défaut, ouverte si #menu est coché -->
+    <nav class="hidden peer-checked:flex flex-col lg:flex lg:flex-row justify-between items-stretch lg:items-center w-full gap-6 pt-6 pb-4 lg:py-0 border-t border-slate-800 lg:border-none mt-4 lg:mt-0">
+        <a href="#popularFormation" class="hover:text-klivio-cyan transition-colors shrink-0 text-center lg:text-left font-medium">
             Les formations
         </a>
 
-        <form class="border rounded-md border-slate-600 bg-klivio-card w-full max-w-md flex items-center justify-between gap-2 px-3 py-2 focus-within:outline-2 focus-within:outline-klivio-cyan" role="search">
+        <form class="border rounded-md border-slate-600 bg-klivio-card w-full lg:max-w-md flex items-center justify-between gap-2 px-3 py-2 focus-within:outline-2 focus-within:outline-klivio-cyan" role="search">
             <input 
                 class="w-full bg-transparent text-sm focus:outline-none" 
                 type="text" 
@@ -69,11 +48,11 @@
             </button>
         </form>
 
-        <div class="flex items-center gap-3 shrink-0">
-            <a class="px-4 py-2 text-sm font-medium text-slate-300 border border-slate-700 rounded-lg hover:text-klivio-white hover:border-klivio-cyan transition-colors" href="#">
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 shrink-0">
+            <a class="px-4 py-2.5 lg:py-2 text-sm font-medium text-center text-slate-300 border border-slate-700 rounded-lg hover:text-klivio-white hover:border-klivio-cyan transition-colors" href="#">
                 Connexion
             </a>
-            <a class="px-5 py-2 text-sm font-bold text-klivio-bleu bg-linear-to-r from-klivio-vert to-klivio-cyan rounded-lg hover:opacity-90 hover:shadow-[0_0_15px_rgba(68,221,138,0.4)] transition-all" href="#">
+            <a class="px-5 py-2.5 lg:py-2 text-sm font-bold text-center text-klivio-bleu bg-linear-to-r from-klivio-vert to-klivio-cyan rounded-lg hover:opacity-90 hover:shadow-[0_0_15px_rgba(68,221,138,0.4)] transition-all" href="#">
                 Inscription
             </a>
         </div>
@@ -401,7 +380,7 @@
 
         </section>
 
-        <section class="klivio-about">
+        <section class="klivio-about" id="regarding">
             <div>
                 <h2>À PROPOS DE KLIVIO</h2>
                     <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>

@@ -18,21 +18,22 @@
     background-size: cover;
     background-position: center;
   }
-  .klivio-card {
-    @apply rounded-xl bg-klivio-card shadow-sm text-klivio-white flex flex-col gap-2 w-100 hover:scale-110 transition;
+    .klivio-card {
+    @apply rounded-xl bg-klivio-card shadow-sm text-klivio-white flex flex-col gap-2 w-full max-w-sm mx-auto lg:max-w-none hover:scale-105 lg:hover:scale-110 transition;
 
-    & .klivio-text{
-      @apply flex flex-col gap-3 px-4 py-2;
+    & .klivio-text {
+      @apply flex flex-col gap-3 px-4 py-4;
     }
   }
 
-  .klivio-container{
-    @apply w-full flex justify-center gap-20;
+  .klivio-container {
+    @apply w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 lg:gap-12 items-stretch;
   }
 
-  .klivio-title{
-    @apply font-bold text-klivio-bleu text-5xl;
+  .klivio-title {
+    @apply font-bold text-klivio-bleu text-3xl sm:text-4xl lg:text-5xl;
   }
+
 
   .klivio-review {
     @apply flex flex-col w-full px-6 md:px-16 py-24 bg-slate-100;
@@ -132,17 +133,14 @@
     & form {
       @apply flex flex-col gap-6;
 
-      /* Ta div unique : place les 2 inputs côte à côte sur ordinateur */
       & > div {
         @apply grid grid-cols-1 md:grid-cols-2 gap-6;
       }
 
-      /* Masque visuellement les labels tout en gardant l'accessibilité */
       & label {
         @apply sr-only;
       }
 
-      /* Style commun des champs Nom, Email et Message */
       & input,
       & textarea {
         @apply w-full rounded-xl border border-slate-400 bg-white px-4 py-3 text-klivio-bleu placeholder:text-slate-500 focus:border-klivio-cyan focus:outline-none focus:ring-2 focus:ring-klivio-cyan/30 transition;
@@ -157,9 +155,12 @@
       }
     }
   }
+
+
   .klivio-divider {
     @apply w-full h-4 bg-linear-to-r from-klivio-vert to-klivio-cyan;
   }
+
 
   .klivio-footer {
     @apply w-full bg-klivio-bleu text-klivio-white pt-16 pb-8 px-6 md:px-16;
