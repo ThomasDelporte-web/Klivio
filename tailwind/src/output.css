@@ -732,7 +732,7 @@
     }
   }
   .banniere-klivio {
-    background-image: radial-gradient(circle at top right, rgba(21, 183, 226, 0.28), transparent 55%), linear-gradient(to right, rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.78)), url("../assets/images/bg-header.png");
+    background-image: linear-gradient(to right, rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.78)), url("../assets/images/bg-header.png");
     background-size: cover;
     background-position: center;
   }

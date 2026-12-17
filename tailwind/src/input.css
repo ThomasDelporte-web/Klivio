@@ -70,8 +70,7 @@
 
     .banniere-klivio {
     background-image: 
-      radial-gradient(circle at top right, rgba(21, 183, 226, 0.28), transparent 55%),
-      linear-gradient(to right, rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.78)),
+      linear-gradient(to right, rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.78)),
       url("../assets/images/bg-header.png");
     background-size: cover;
     background-position: center;
@@ -82,7 +81,6 @@
       .klivio-card {
     @apply relative rounded-2xl bg-klivio-card shadow-lg text-klivio-white flex flex-col w-full max-w-sm mx-auto lg:max-w-none overflow-hidden border border-slate-700/70 hover:border-klivio-vert hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(68,221,138,0.2)] transition-all duration-300;
 
-    /* Image avec léger zoom fluide au survol de la carte */
     & img {
       @apply w-full h-48 object-cover transition-transform duration-500;
     }
@@ -90,7 +88,6 @@
     & .klivio-text {
       @apply relative flex flex-col gap-3 p-6 flex-1;
 
-            /* Badge de prix sombre très lisible par-dessus l'image verte */
       & > div:first-child {
         @apply -mt-11 mb-1 self-end px-4 py-1.5 rounded-full font-bold text-sm bg-klivio-bleu text-klivio-white border-2 border-klivio-white shadow-lg w-auto;
 
@@ -161,7 +158,9 @@
       }
     }
   }
+
   /*  ADVANTAGES  */
+  
   .klivio-feature {
     @apply w-full max-w-7xl mx-auto px-6 md:px-16 py-24 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center;
 
